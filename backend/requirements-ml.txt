@@ -1,0 +1,3 @@
+# Optional dense semantic embedding support (install if you have sufficient disk & RAM)
+# Automatically used by app/services/matching_service.py when installed.
+sentence-transformers>=3.0.0,<4.0.0
